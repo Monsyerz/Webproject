@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New York City</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+  <header class="header">
+    <div class="header-content">
+      <a class="logo-link" href="index.html" aria-label="Go to Home page">
+        <img src="logo.svg" alt="New York State logo">
+        <span>New York State</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="city1.html">Capital City Albany</a></li>
+          <li><a class="nav-link active" href="city2.html" aria-current="page">New York City</a></li>
+          <li><a class="nav-link" href="city3.html">Buffalo</a></li>
+          <li><a class="nav-link" href="form.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-site">
+    
+    <div class="container top-row">
+
+      <section class="box" aria-labelledby="nyc-title">
+        <h1 id="nyc-title">New York City, New York</h1>
+
+        <figure class="image">
+          <img src="newyork-image.jpg" alt="View of New York City skyline">
+          <figcaption>New York City – "The City That Never Sleeps"</figcaption>
+        </figure>
+      </section>
+
+      <aside class="box" aria-label="Quick facts about New York City">
+        <section>
+          <h2>Demographic / Region</h2>
+          <p><strong>Region:</strong> Downstate New York – New York City Metropolitan Area</p>
+          <p><strong>Classification:</strong> Urban</p>
+        </section>
+
+        <section>
+          <h2>Population and Cost of Living</h2>
+          <p><strong>Population (2020 Census):</strong> 8,804,190</p>
+          <p><strong>Year incorporated:</strong> 1898 (consolidation of the five boroughs)</p>
+          <p><strong>New York City median household income:</strong> $80,483 (2020–2024)</p>
+          <p><strong>New York State median household income:</strong> $85,974 (2020–2024)</p>
+          <p><strong>Income comparison:</strong> New York City’s median household income is approximately 6% lower than the New York State median.</p>
+          <p><strong>Cost of living context:</strong> New York City has a significantly higher cost of living than most other areas of New York State, particularly in housing and transportation.</p>
+        </section>
+      </aside>
+
+    </div>
+
+
+    <section class="box">
+      <h2>Historic Places in New York City</h2>
+
+      <table class="city-table">
+        <caption>Selected Historic Landmarks in New York City</caption>
+
+        <thead>
+          <tr>
+            <th>Place</th>
+            <th>Year Established</th>
+            <th>Image</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Brooklyn Bridge</td>
+            <td>1883</td>
+            <td>
+              <img src="brooklyn-bridge.jpg" alt="Brooklyn Bridge connecting Manhattan and Brooklyn">
+            </td>
+          </tr>
+
+          <tr>
+            <td>Central Park</td>
+            <td>1857</td>
+            <td>
+              <img src="central-park.jpg" alt="Central Park in Manhattan">
+            </td>
+          </tr>
+
+          <tr>
+            <td>Empire State Building</td>
+            <td>1931</td>
+            <td>
+              <img src="empire-state-building.jpg" alt="Empire State Building in New York City">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>
+      © <span id="year"></span> New York State |
+      <a href="https://www.ny.gov" target="_blank" rel="noopener noreferrer"> Official NY State Website</a>
+      |
+      <a href="#top" class="to-top">Back to top</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

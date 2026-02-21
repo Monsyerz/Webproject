@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New York State</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">  
+  <header class="header">
+    <div class="header-content">
+      <a class="logo-link" href="index.html" aria-label="Go to Home page">
+        <img src="logo.svg" alt="New York State logo">
+        <span>New York State</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="city1.html">Capital City Albany</a></li>
+          <li><a class="nav-link" href="city2.html">New York City</a></li>
+          <li><a class="nav-link" href="city3.html">Buffalo</a></li>
+          <li><a class="nav-link" href="form.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-site">
+    <div class="container top-row">
+      <section class="box" aria-labelledby="box-title">
+        <h1 id="box-title">Welcome to New York State</h1>
+        <p>New York offers a mix of cultures, landscapes, and opportunities for visitors and residents alike.</p>
+        <p>Explore the diverse attractions and experiences that New York State has to offer.</p>
+        <h2>Top Places to Visit in New York State</h2>
+        <ol>
+          <li>
+            Empire State Building – New York City (<a href="https://www.esbnyc.com" target="_blank" rel="noopener noreferrer">visit site</a>)
+          </li>
+          <li>
+            New York State Capitol – Albany (<a href="https://empirestateplaza.ny.gov/" target="_blank" rel="noopener noreferrer">visit site</a>)
+          </li>
+          <li>
+            Buffalo City Hall – Buffalo (<a href="https://www.buffalony.gov/" target="_blank" rel="noopener noreferrer">visit site</a>)
+          </li>
+          <li>
+          Niagara Falls – Niagara Falls (<a href="https://www.niagarafallsstatepark.com" target="_blank" rel="noopener noreferrer">visit site</a>)
+          </li>
+          <li>
+          Adirondack State Park – Upstate New York (<a href="https://visitadirondacks.com/about/adirondack-park" target="_blank" rel="noopener noreferrer">visit site</a>)
+          </li>
+        </ol>
+
+      </section>    
+
+      <aside class="box image" aria-label="Image and quick info">
+        <figure>
+          <img src="ny-image.jpg" alt="Scenic view of New York State">
+          <figcaption>Scenery from New York City - Statue of Liberty</figcaption>
+        </figure>
+      </aside>
+    </div>
+
+    <div class="bottom-row" aria-label="Featured cities">
+      <section class="box">
+        <h2>Albany</h2>
+        <p>Learn about Albany: government, history, and local landmarks.</p>
+        <a href="city1.html">Go to Albany →</a>
+      </section>
+
+      <section class="box">
+        <h2>New York City</h2>
+        <p>Explore New York City: neighborhoods, attractions, and culture.</p>
+        <a href="city2.html">Go to New York City →</a>
+      </section>
+
+      <section class="box">
+        <h2>Buffalo</h2>
+        <p>Discover Buffalo: architecture, waterfront, and nearby Niagara Falls.</p>
+        <a href="city3.html">Go to Buffalo →</a>
+      </section>
+
+      <section class="box">
+        <h2>Do you have questions?</h2>
+        <p>Contact Us</p>
+        <a href="form.html">Go to Contact Us →</a>
+      </section>
+    </div>
+  </main>
+
+   <footer class="footer">
+    <p>
+      © <span id="year"></span> New York State |
+      <a href="https://www.ny.gov" target="_blank" rel="noopener noreferrer"> Official NY State Website</a>
+      |
+      <a href="#top" class="to-top">Back to top</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capital City Albany</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+  <header class="header">
+    <div class="header-content">
+      <a class="logo-link" href="index.html" aria-label="Go to Home page">
+        <img src="logo.svg" alt="New York State logo">
+        <span>New York State</span>
+      </a>
+
+      
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="city1.html" aria-current="page">Capital City Albany</a></li>
+          <li><a class="nav-link" href="city2.html">New York City</a></li>
+          <li><a class="nav-link" href="city3.html">Buffalo</a></li>
+          <li><a class="nav-link" href="form.html">Contact Us</a></li>
+          </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <main class="main-site">
+    <div class="container top-row">
+
+      <section class="box" aria-labelledby="albany-title">
+        <h1 id="albany-title">Albany, New York - Capital City</h1>
+
+        <figure class="image">
+          <img src="albany-image.jpg" alt="View of Albany cityscape">
+          <figcaption>Albany Cityscape</figcaption>
+        </figure>
+      </section>
+
+      <aside class="box" aria-label="Quick facts about Albany">
+        <section>
+          <h2>Demographic / Region</h2>
+          <p><strong>Region:</strong> Upstate New York - Capital District</p>
+          <p><strong>Classification:</strong> Urban (city; part of a metro region)</p>
+        </section>
+
+        <section>
+          <h2>Population and Cost of Living</h2>
+          <p><strong>Population (2020 Census):</strong> 99,224</p>
+          <p><strong>Year incorporated:</strong> 1686</p>
+          <p><strong>Albany median household income:</strong> $61,986 (2020–2024)</p>
+          <p><strong>New York State median household income:</strong> $85,974 (2020–2024)</p>
+          <p><strong>Income comparison:</strong> Albany’s median household income is approximately 28% lower than the New York State median.</p>
+          <p><strong>Cost of living context:</strong> Albany is generally more affordable than New York City and many downstate areas, particularly in housing and rent costs.</p>
+        </section>
+      </aside>
+
+    </div>
+
+    <section class="box">
+      <h2>Historic Places in Albany</h2>
+
+      <table class="city-table">
+
+        <caption>Selected Historic Landmarks in Albany</caption>
+
+        <thead>
+          <tr>
+            <th>Place</th>
+            <th>Year Established</th>
+            <th>Image</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>New York State Capitol</td>
+            <td>1899</td>
+            <td>
+              <img src="albany-capitol.jpg" alt="New York State Capitol building in Albany">
+            </td>
+          </tr>
+
+          <tr>
+            <td>Empire State Plaza</td>
+            <td>1965</td>
+            <td>
+              <img src="empire-plaza.jpg" alt="Empire State Plaza complex in Albany">
+            </td>
+          </tr>
+
+          <tr>
+            <td>Cultural Education Center</td>
+            <td>1978</td>
+            <td>
+              <img src="cultural-education-center.jpg" alt="Cultural Education Center in Albany">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>
+      © <span id="year"></span> New York State |
+      <a href="https://www.ny.gov" target="_blank" rel="noopener noreferrer"> Official NY State Website</a>
+      |
+      <a href="#top" class="to-top">Back to top</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
